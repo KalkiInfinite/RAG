@@ -5,11 +5,6 @@
 *.key
 *.pem
 
-# ===== Claude Code / editor private files (hidden from GitHub) =====
-.claude/
-.vscode/
-.idea/
-
 # ===== Python virtual environment & caches =====
 .venv/
 venv/
