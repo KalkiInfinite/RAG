@@ -1,0 +1,5 @@
+anthropic>=0.40
+chromadb>=0.5
+sentence-transformers>=3.0
+markitdown[all]>=0.0.1
+python-dotenv>=1.0

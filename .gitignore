@@ -1,0 +1,33 @@
+# ===== Secrets — NEVER commit these =====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# ===== Claude Code / editor private files (hidden from GitHub) =====
+.claude/
+.vscode/
+.idea/
+
+# ===== Python virtual environment & caches =====
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# ===== RAG project data (machine-specific, regenerated locally) =====
+# local vector database
+db/
+# your private documents (but keep the empty folder)
+docs/*
+!docs/.gitkeep
+
+# ===== OS / misc junk =====
+.DS_Store
+Thumbs.db
+*.log
